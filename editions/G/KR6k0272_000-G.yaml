@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0272/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 事鈔持犯方軌篇表記
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2257.xml
+    old_id: G104n2257
+hash: sha256:8f77f7906f4f6cffc25206e8faf6dfa9d3751677a6e62003881e9eb9cebb61f7
